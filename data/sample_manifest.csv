@@ -1,0 +1,13 @@
+filename,class_name,seed,width,height,source
+samples/healthy_1.png,healthy,123,128,128,synthetic (procedurally generated)
+samples/healthy_2.png,healthy,124,128,128,synthetic (procedurally generated)
+samples/healthy_3.png,healthy,125,128,128,synthetic (procedurally generated)
+samples/leaf_spot_1.png,leaf_spot,123,128,128,synthetic (procedurally generated)
+samples/leaf_spot_2.png,leaf_spot,124,128,128,synthetic (procedurally generated)
+samples/leaf_spot_3.png,leaf_spot,125,128,128,synthetic (procedurally generated)
+samples/yellowing_1.png,yellowing,123,128,128,synthetic (procedurally generated)
+samples/yellowing_2.png,yellowing,124,128,128,synthetic (procedurally generated)
+samples/yellowing_3.png,yellowing,125,128,128,synthetic (procedurally generated)
+samples/blight_1.png,blight,123,128,128,synthetic (procedurally generated)
+samples/blight_2.png,blight,124,128,128,synthetic (procedurally generated)
+samples/blight_3.png,blight,125,128,128,synthetic (procedurally generated)
